@@ -35,6 +35,8 @@ python -m http.server 8000     # затем откройте http://localhost:80
 
 Любой статичный сервер (nginx, `npx serve`, VS Code Live Server) подойдёт — приложению нужен только раздача статических файлов.
 
+**Способ 3 — онлайн.** Публичная версия на Railway: **https://nordflow-tasks.up.railway.app** (деплой автоматический: push в GitHub → автопересборка).
+
 Требования: современный браузер (Chrome, Edge, Firefox, Safari). Node.js нужен **только** для запуска автотестов.
 
 ---
